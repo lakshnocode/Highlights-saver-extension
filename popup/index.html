@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Highlights</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h2>Highlights</h2>
+      <div id="status">Loading…</div>
+    </header>
+
+    <main id="list"></main>
+
+    <div id="controls">
+      <input id="api-key" placeholder="OpenAI API key (optional for Summarize)" />
+      <button id="save-key">Save Key</button>
+      <button id="clear-key">Clear Key</button>
+    </div>
+
+    <footer>
+      <button id="open-storage">Open storage (dev)</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
